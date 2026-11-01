@@ -1,4 +1,4 @@
-# University of Twente (university-of-twente)
+# University of Twente
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,88 +64,161 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The University of Twente (Universiteit Twente, UT) is a public technical research university founded in 1961 in Enschede, Netherlands. This repository catalogs the university's publicly confirmable developer and API footprint as an [APIs.json](http://apisjson.org) provider profile, produced under the API Evangelist **university pipeline**, which settles *who operates* each surface before saving any contract.
+The University of Twente (Universiteit Twente, UT), founded in 1961 in Enschede, Netherlands, is a public technical research university. Its programmable footprint is small but, unusually for this cohort, not empty and not borrowed: the university operates one API of its own. The University of Twente Energy API at energyapi.utwente.nl publishes an OpenAPI 3.0.1 contract and a Swagger UI, requires no authentication, and serves historical electricity, gas, heat, water and solar metering for 103 named campus resources — with a CO2-equivalent mode computed against the Dutch national energy mix — from the university's own network. It backs the public Energy Data Platform at energydata.utwente.nl. Around that single owned contract, everything else is a relationship rather than an engineering artifact, and is recorded as such. The university runs its own SAML 2.0 identity provider on a Microsoft Entra ID tenant, registered in the SURFconext national federation with the Shibboleth scope utwente.nl — the strongest institution-operated surface it has after the Energy API. Its library is a Crossref member in its own name (prefix 10.3990). It publishes a live Erasmus Without Paper node declaring fifteen student-mobility APIs scoped to HEI ID utwente.nl. Its research information system, learning management system, student information system and research-data repository are all tenancies on Elsevier Pure, Instructure Canvas, CACI OSIRIS and 4TU.ResearchData respectively — real institutional facts, none of them the university's contract. There is no central developer portal, no API catalog and no published terms for the one API that exists. A previously catalogued OAI-PMH endpoint on the Pure host was re-probed on 2026-09-01 and does not respond; that claim has been corrected rather than carried forward.
 
-Unusually for this cohort, the footprint is neither empty nor borrowed: the university operates **one API of its own**. Everything else here is a relationship — a federation membership, a registry membership, or a tenancy on a vendor platform — and is labelled as such rather than credited as the university's engineering.
+**Areas:** University · Higher Education · Education · Technical University · Netherlands · Europe · Open Data · Energy · Sustainability · Research Data · Identity Federation · Student Mobility
 
-- APIs.json: https://raw.githubusercontent.com/api-evangelist/university-of-twente/refs/heads/main/apis.yml
-- Run with Naftiko: https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=university-of-twente-api-evangelist&utm_content=repo
+## University of Twente on APIs.io
 
-## Type
+Everything profiled for University of Twente is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/university-of-twente/](https://apis.io/providers/university-of-twente/)** — or go straight to one of the APIs or properties below.
 
-- Type: Index (`x-type: university`, `x-category: Technical University`)
-- Position: Provider
-- Access: Public
+### APIs (10)
 
-## Tags
+- [University of Twente Energy API](https://apis.io/apis/university-of-twente/energy-api/) — The university's own API, and the only contract in this profile it wrote. A public, unauthenticated REST service on the university's own network…
+- [University of Twente SAML 2.0 Identity Provider (SURFconext)](https://apis.io/apis/university-of-twente/saml-idp-surfconext/) — The university's own SAML 2.0 identity provider, entityID https://sts.windows.net/723246a1-c3f5-43c5-acdc-43adb404ac4d/, running on a Microsoft Entra ID…
+- [University of Twente Erasmus Without Paper Node](https://apis.io/apis/university-of-twente/ewp-mobility-node/) — A live Erasmus Without Paper discovery manifest served on a University of Twente hostname, declaring fifteen EWP APIs with every endpoint URL scoped to the…
+- [University of Twente Library Crossref Membership](https://apis.io/apis/university-of-twente/crossref-membership/) — The University Library registers DOIs with Crossref in the university's own name. Crossref member 2372, "University Library/University of Twente", located…
+- [UT Research Information (Elsevier Pure)](https://apis.io/apis/university-of-twente/pure-research-information/) — The university's research information system and publication repository, at research.utwente.nl with the back-office at ris.utwente.nl and persistent-URL…
+- [University of Twente Canvas LMS Tenant](https://apis.io/apis/university-of-twente/canvas-lms/) — The university's learning management system, canvas.utwente.nl, a CNAME to utwente-vanity.instructure.com. Its LTI 1.3 platform JWKS at…
+- [University of Twente OSIRIS Student Information System](https://apis.io/apis/university-of-twente/osiris-student-information/) — The registrar and course-registration system. osiris.utwente.nl redirects to utwente.osiris-student.nl, an institution-specific subdomain on CACI's OSIRIS…
+- [University of Twente collections in 4TU.ResearchData](https://apis.io/apis/university-of-twente/4tu-researchdata/) — 4TU.ResearchData is the research-data repository the University of Twente co-founded, hosted and governed by TU Delft on the open-source djehuty platform at…
+- [University of Twente llms.txt Programme Catalog](https://apis.io/apis/university-of-twente/llms-txt/) — A machine-readable study-programme document the university serves from its own web root at www.utwente.nl/llms.txt, addressed explicitly at language models.…
+- [University of Twente Dashboard API](https://apis.io/apis/university-of-twente/university-of-twente-dashboard-api/) — The Dashboard API from University of Twente — 1 operation(s) for dashboard.
 
-University, Higher Education, Education, Technical University, Netherlands, Europe, Open Data, Energy, Sustainability, Research Data, Identity Federation, Student Mobility, Open Science
+### Published properties
 
-## Surfaces, by operator
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Every entry carries an `x-operator` saying who runs the thing it describes.
+#### JSON Schema (8)
 
-### `institution` — the university's own
+The data models the API reads and writes.
 
-- **University of Twente Energy API** — a public, unauthenticated REST API on the university's own network (`energyapi.utwente.nl`, 130.89.3.170), publishing an **OpenAPI 3.0.1** contract and a Swagger UI. Serves historical electricity, gas, heat, water and solar metering for **103 named campus resources**, at hour/day/week/month/year resolution back to at least 2019, with a CO2-equivalent mode computed against the Dutch national energy mix. It backs the public Energy Data Platform at `energydata.utwente.nl`. Contract: [openapi/university-of-twente-energy-api-openapi.yml](openapi/university-of-twente-energy-api-openapi.yml) · pristine: [openapi/_original/](openapi/_original/university-of-twente-energy-api-openapi.json)
-- **llms.txt programme catalog** — a machine-readable study-programme document at `www.utwente.nl/llms.txt`, addressed at language models. Genuinely institution-served, and genuinely defective: despite being JSON-shaped it is *not valid JSON* (it contains JavaScript block comments), and its bachelor and master arrays are elided rather than populated.
+- [Building](https://apis.io/schemas/university-of-twente/building/)
+- [Dashboard](https://apis.io/schemas/university-of-twente/dashboard/)
+- [Data Point](https://apis.io/schemas/university-of-twente/data-point/)
+- [Energy Response](https://apis.io/schemas/university-of-twente/energy/)
+- [Measure](https://apis.io/schemas/university-of-twente/measure/)
+- [Resource Response](https://apis.io/schemas/university-of-twente/resource/)
+- [Result](https://apis.io/schemas/university-of-twente/result/)
+- [Saving](https://apis.io/schemas/university-of-twente/saving/)
 
-### `federation` — shared by definition, the IdP behind it is theirs
+#### JSON-LD (1)
 
-- **SAML 2.0 Identity Provider** — entityID `https://sts.windows.net/723246a1-c3f5-43c5-acdc-43adb404ac4d/`, a Microsoft Entra ID tenant registered in **SURFconext**, the Dutch national research and education federation, carrying the Shibboleth metadata extension `shibmd:Scope utwente.nl`. Both its SAML metadata and its OpenID Connect discovery document are public.
+Linked-data contexts for the provider's vocabulary.
 
-### `registry` — a fact about them, not a contract of theirs
+- [University Of Twente Context](https://apis.io/jsonld/university-of-twente/university-of-twente-context/)
 
-- **Crossref membership** — member 2372, *University Library/University of Twente*, DOI prefix **10.3990**, 599 member DOIs. Also registered in ROR as `https://ror.org/006hf6230`. Deliberately **not** recorded as a DataCite member: the university has no DataCite client of its own.
+#### Examples (3)
 
-### `tenant` — their data, the vendor's contract
+Example requests and responses.
 
-- **UT Research Information (Elsevier Pure)** — `research.utwente.nl` and `ris.utwente.nl` both CNAME to `utwente-pva.elsevierpure.com`.
-- **Canvas LMS (Instructure)** — `canvas.utwente.nl` CNAMEs to `utwente-vanity.instructure.com`; its LTI 1.3 platform JWKS is public.
-- **OSIRIS student information system (CACI)** — `osiris.utwente.nl` redirects to `utwente.osiris-student.nl`. The authoritative course catalog and timetable live here, behind a login.
-- **4TU.ResearchData** — two named UT scopes, groups 28592 (`utwente.nl`) and 28634 (`student.utwente.nl`), in a repository TU Delft operates.
-- **Erasmus Without Paper node** — a live discovery manifest declaring **15 EWP student-mobility APIs**, every endpoint scoped to HEI ID `utwente.nl`, served on a UT hostname from SOP's Mobility-Online platform.
+- [University Of Twente Energy Dashboard Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-dashboard-example/)
+- [University Of Twente Energy Resources Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-resources-example/)
+- [University Of Twente Energy Series Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-series-example/)
 
-## Artifacts
+#### Governance rules (1)
 
-| | |
+Spectral rulesets for the provider's contracts.
+
+- [University of Twente — openapi rules](https://apis.io/rules/university-of-twente/university-of-twente-openapi-spectral-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [University Of Twente Authentication](https://apis.io/security/university-of-twente/university-of-twente-authentication/)
+- [University Of Twente Domain Security](https://apis.io/security/university-of-twente/university-of-twente-domain-security/)
+- [University Of Twente Vulnerability Disclosure](https://apis.io/security/university-of-twente/university-of-twente-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [University Of Twente Scopes](https://apis.io/scopes/university-of-twente/university-of-twente-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [University Of Twente Plans Pricing](https://apis.io/plans/university-of-twente/university-of-twente-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [University Of Twente Rate Limits](https://apis.io/rate-limits/university-of-twente/university-of-twente-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [University Of Twente Finops](https://apis.io/finops/university-of-twente/university-of-twente-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.utwente.nl/en/)
+- [Documentation](https://www.utwente.nl/en/sustainability/sustainability-on-campus/resources/open-data/)
+- [API reference](https://energyapi.utwente.nl/)
+- [Support](https://www.utwente.nl/en/service-portal/)
+- [Blog](https://www.utwente.nl/en/news/)
+- [Security](https://www.utwente.nl/en/cyber-safety/)
+- [Terms of service](https://www.utwente.nl/en/about-our-website/disclaimer/)
+- [Privacy policy](https://www.utwente.nl/en/about-our-website/)
+- [GitHub](https://github.com/utwente)
+
+## API Evangelist rating
+
+**Kin Score 41.5** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
 |---|---|
-| OpenAPI (+ pristine original) | [openapi/](openapi/) |
-| JSON Schema (8) | [json-schema/](json-schema/) |
-| Examples (probed live) | [examples/](examples/) |
-| Spectral ruleset | [rules/](rules/) |
-| Vocabulary | [vocabulary/](vocabulary/) |
-| JSON-LD context | [json-ld/](json-ld/) |
-| Authentication | [authentication/](authentication/) |
-| Scopes (evidenced empty set) | [scopes/](scopes/) |
-| Errors | [errors/](errors/) |
-| Conformance (`education` regime) | [conformance/](conformance/) |
-| Lifecycle | [lifecycle/](lifecycle/) |
-| Plans / Rate Limits / FinOps | [plans/](plans/) · [rate-limits/](rate-limits/) · [finops/](finops/) |
-| Per-URL probe log | [review.yml](review.yml) |
+| Discoverability | 57.1 |
+| Contract quality | 51.1 |
+| Contract governance | 31.8 |
+| Operational transparency | 18.4 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 26.3 |
 
-## Domain standards (`education` regime)
+**Agent readiness 21.2** — agent-aware
 
-Probed, not claimed. Full evidence in [conformance/](conformance/university-of-twente-conformance.yml).
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
-- **saml** ✓ · **shibboleth** ✓ · **lti** ✓ · **crossref** ✓ · **orcid** partial
-- **oai-pmh** ✗ · **datacite** ✗ · **scim** ✗ · **oneroster** ✗ · **ed-fi** ✗ · **caliper** ✗ · **qti** ✗
+**Regulatory alignment 48.0** — Education & Research
 
-## Timestamps
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/university-of-twente/](https://apis.io/providers/university-of-twente/).
 
-- Created: 2026-06-03
-- Modified: 2026-09-01
+## How this profile is made
 
-## Notes
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-All entries reflect publicly verifiable information only; no endpoints were fabricated, and no vendor contract is saved under this slug.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for University of Twente: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
-**Two corrections were made on 2026-09-01.** First, this repo previously carried a *UT Research Information (Pure) OAI-PMH* entry as the university's only API. Re-probing found no working endpoint — `/ws/oai?verb=Identify` returns 500, `/ws/oai/?verb=Identify` returns 404 — and the library page formerly cited as documenting it no longer mentions OAI-PMH at all. The Pure *relationship* was kept and re-labelled `x-operator: tenant`; the endpoint claim was retired. Second, and in the other direction, the university's only institution-operated API was missing from the profile entirely; it was found from the university's own open-data page and confirmed by the `energydata.utwente.nl` JavaScript bundle, which names the API host and its path template.
+## Open an issue
 
-**Two defects were measured in the Energy API contract** and are recorded rather than smoothed over: the spec declares RFC 7807 `ProblemDetails` on 400 but the service returns a bespoke `{error, results}` envelope, and `GET /api/Dashboard` is documented as 200 but returned 400 when probed. The contract also declares no `servers[]` and no `operationId` on any operation, and `info.contact` routes readers to the contracted developer rather than to the university.
-
-See [review.yml](review.yml) for per-URL probe results.
-
-## Maintainers
-
-- Kin Lane — kin@apievangelist.com
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/university-of-twente/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
