@@ -89,7 +89,13 @@ Everything profiled for University of Twente is published on APIs.io rather than
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (8)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [University of Twente Agentic Access](https://apis.io/agentic-access/university-of-twente/university-of-twente-agentic-access/)
+
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
@@ -101,6 +107,7 @@ The data models the API reads and writes.
 - [Resource Response](https://apis.io/schemas/university-of-twente/resource/)
 - [Result](https://apis.io/schemas/university-of-twente/result/)
 - [Saving](https://apis.io/schemas/university-of-twente/saving/)
+- [Dashboard](https://apis.io/schemas/university-of-twente/university-of-twente-dashboard/)
 
 #### JSON-LD (1)
 
@@ -112,47 +119,48 @@ Linked-data contexts for the provider's vocabulary.
 
 Example requests and responses.
 
-- [University Of Twente Energy Dashboard Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-dashboard-example/)
-- [University Of Twente Energy Resources Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-resources-example/)
-- [University Of Twente Energy Series Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-series-example/)
+- [University of Twente Energy Dashboard Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-dashboard-example/)
+- [University of Twente Energy Resources Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-resources-example/)
+- [University of Twente Energy Series Example](https://apis.io/examples/university-of-twente/university-of-twente-energy-series-example/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [University of Twente — openapi rules](https://apis.io/rules/university-of-twente/university-of-twente-openapi-spectral-rules/)
+- [University of Twente API Rules](https://apis.io/rules/university-of-twente/university-of-twente-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [University Of Twente Authentication](https://apis.io/security/university-of-twente/university-of-twente-authentication/)
-- [University Of Twente Domain Security](https://apis.io/security/university-of-twente/university-of-twente-domain-security/)
-- [University Of Twente Vulnerability Disclosure](https://apis.io/security/university-of-twente/university-of-twente-vulnerability-disclosure/)
+- [University of Twente Authentication](https://apis.io/security/university-of-twente/university-of-twente-authentication/)
+- [University of Twente Domain Security](https://apis.io/security/university-of-twente/university-of-twente-domain-security/)
+- [University of Twente Vulnerability Disclosure](https://apis.io/security/university-of-twente/university-of-twente-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [University Of Twente Scopes](https://apis.io/scopes/university-of-twente/university-of-twente-scopes/)
+- [University of Twente Scopes](https://apis.io/scopes/university-of-twente/university-of-twente-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [University Of Twente Plans Pricing](https://apis.io/plans/university-of-twente/university-of-twente-plans-pricing/)
+- [University of Twente Plans Pricing](https://apis.io/plans/university-of-twente/university-of-twente-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [University Of Twente Rate Limits](https://apis.io/rate-limits/university-of-twente/university-of-twente-rate-limits/)
+- [University of Twente Rate Limits](https://apis.io/rate-limits/university-of-twente/university-of-twente-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [University Of Twente Finops](https://apis.io/finops/university-of-twente/university-of-twente-finops/)
+- [University of Twente Finops](https://apis.io/finops/university-of-twente/university-of-twente-finops/)
 
 ## Where to find this API
 
@@ -170,18 +178,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 51.1 |
+| Discoverability | 64.3 |
+| Contract quality | 59.9 |
 | Contract governance | 31.8 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 26.3 |
+| Access clarity | 36.2 |
 
-**Agent readiness 21.2** — agent-aware
+**Agent readiness 20.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -206,6 +214,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 48.0** — Education & Research
 
